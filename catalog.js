@@ -36,8 +36,9 @@ window.QUANTLAB_DATA = {
       logo: "./assets/products/waveclock/logo.png",
       shots: [
         "./assets/products/waveclock/s1.webp",
+        "./assets/products/waveclock/zero_repaint.gif",
         "./assets/products/waveclock/s2.webp",
-        "./assets/products/waveclock/s3.webp",
+        "./assets/products/waveclock/combo.gif",
       ],
       mql5Url: "https://www.mql5.com/en/market/product/221443",
       blogUrl: "https://www.mql5.com/en/blogs/post/786661",
@@ -78,7 +79,7 @@ window.QUANTLAB_DATA = {
       ],
       mql5Url: "https://www.mql5.com/en/market/product/221668",
       blogUrl: "https://www.mql5.com/en/blogs/post/786744",
-      youtubeId: "i2m2Y_nygb8",
+      youtubeId: "6gMCrvpT0jY",
       pairsWith: "WaveClock / PressureClock",
     },
     {
@@ -115,7 +116,7 @@ window.QUANTLAB_DATA = {
       ],
       mql5Url: "https://www.mql5.com/en/market/product/221741",
       blogUrl: "https://www.mql5.com/en/blogs/post/786745",
-      youtubeId: "i2m2Y_nygb8",
+      youtubeId: "eqK0M1WWhJI",
       pairsWith: "HonestRibbon / LiquidityRadar",
     },
     {
@@ -151,7 +152,7 @@ window.QUANTLAB_DATA = {
         "./assets/products/portfolio-dashboard/s2.webp",
         "./assets/products/portfolio-dashboard/s3.webp",
       ],
-      mql5Url: "https://www.mql5.com/en/market/product/218778",
+      mql5Url: "https://www.mql5.com/en/market/product/220216",
       blogUrl: "https://www.mql5.com/en/blogs/post/785983",
       youtubeId: "_QAv-DS7JqI",
       pairsWith: "Dynamic Grid Manager",
@@ -190,7 +191,7 @@ window.QUANTLAB_DATA = {
       ],
       mql5Url: "https://www.mql5.com/en/market/product/221667",
       blogUrl: "https://www.mql5.com/en/blogs/post/786743",
-      youtubeId: "i2m2Y_nygb8",
+      youtubeId: "Lyc-vY4qKZk",
       pairsWith: "WaveEffort (Free)",
     },
     {
@@ -227,7 +228,7 @@ window.QUANTLAB_DATA = {
       ],
       mql5Url: "https://www.mql5.com/en/market/product/221665",
       blogUrl: "https://www.mql5.com/en/blogs/post/786742",
-      youtubeId: "i2m2Y_nygb8",
+      youtubeId: "Qnm5QEIo4ew",
       pairsWith: "RegimeCompass (Free)",
     },
     {
@@ -264,7 +265,7 @@ window.QUANTLAB_DATA = {
       ],
       mql5Url: "https://www.mql5.com/en/market/product/221662",
       blogUrl: "https://www.mql5.com/en/blogs/post/786741",
-      youtubeId: "i2m2Y_nygb8",
+      youtubeId: "24EJxj_LeGo",
       pairsWith: "RegimeCompass (Free)",
     },
     {
@@ -299,7 +300,7 @@ window.QUANTLAB_DATA = {
         "./assets/products/dynamic-grid-manager/s1.webp",
         "./assets/products/dynamic-grid-manager/s2.webp",
       ],
-      mql5Url: "https://www.mql5.com/en/market/product/220216",
+      mql5Url: "https://www.mql5.com/en/market/product/218778",
       blogUrl: "https://www.mql5.com/en/blogs/post/785358",
       youtubeId: "TfsxkQEW3j8",
       pairsWith: "Portfolio Dashboard (Free)",
@@ -339,8 +340,8 @@ window.QUANTLAB_DATA = {
         "Monitor account equity, daily risk limits, and Asset Radar on the free Dashboard, then launch Dynamic Grid Manager in 1 click to scale inside fixed SL/TP bounds.",
       descPt:
         "Acompanhe risco diário, capital e Radar de Ativos no Dashboard gratuito e dispare o Dynamic Grid Manager em 1 clique para escalar dentro do SL/TP fixo.",
-      freeUrl: "https://www.mql5.com/en/market/product/218778",
-      proUrl: "https://www.mql5.com/en/market/product/220216",
+      freeUrl: "https://www.mql5.com/en/market/product/220216",
+      proUrl: "https://www.mql5.com/en/market/product/218778",
     },
   ],
   directEditions: [
@@ -382,6 +383,13 @@ window.QUANTLAB_DATA = {
     },
   ],
   videos: [
+    {
+      id: "iUQ7wJikzOw",
+      tagEn: "LIVE XAUUSD SHORT",
+      tagPt: "SHORT AO VIVO OURO",
+      titleEn: "XAUUSD Zero-Repaint Live Test — WaveClock + WaveEffort #Shorts",
+      titlePt: "Ouro XAUUSD Sem Repintura ao Vivo — WaveClock + WaveEffort #Shorts",
+    },
     {
       id: "y1d2tkkmWyU",
       tagEn: "FLAGSHIP INDICATOR",
