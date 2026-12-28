@@ -308,7 +308,9 @@ window.QUANTLAB_DATA = {
       logo: "./assets/products/dynamic-grid-manager/logo.png",
       shots: [
         "./assets/products/dynamic-grid-manager/s1.webp",
+        "./assets/products/dynamic-grid-manager/normal_fills.gif",
         "./assets/products/dynamic-grid-manager/s2.webp",
+        "./assets/products/dynamic-grid-manager/tp_win.gif",
       ],
       mql5Url: "https://www.mql5.com/en/market/product/218778",
       blogUrl: "https://www.mql5.com/en/blogs/post/785358",
@@ -393,6 +395,13 @@ window.QUANTLAB_DATA = {
     },
   ],
   videos: [
+    {
+      id: "ugZ_wpedWlY",
+      tagEn: "NEW • REAL-TICKS +$816.20",
+      tagPt: "NOVO • TICK REAL +$816,20",
+      titleEn: "Turn Gold Pullbacks Into Profit Inside SL & TP — Dynamic Grid Manager #Shorts",
+      titlePt: "Lucrando em Pullback no Ouro Dentro do SL e TP — Dynamic Grid Manager #Shorts",
+    },
     {
       id: "55Yjw3xy-mM",
       tagEn: "NEW • FULL-BLEED SHORT",
