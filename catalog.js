@@ -187,7 +187,9 @@ window.QUANTLAB_DATA = {
       logo: "./assets/products/pressureclock/logo.png",
       shots: [
         "./assets/products/pressureclock/s1.webp",
+        "./assets/products/pressureclock/squeeze.gif",
         "./assets/products/pressureclock/s2.webp",
+        "./assets/products/pressureclock/combo.gif",
       ],
       mql5Url: "https://www.mql5.com/en/market/product/221667",
       blogUrl: "https://www.mql5.com/en/blogs/post/786743",
@@ -383,6 +385,13 @@ window.QUANTLAB_DATA = {
     },
   ],
   videos: [
+    {
+      id: "yFu5kjqmu-E",
+      tagEn: "NEW • FULL-BLEED SHORT",
+      tagPt: "NOVO • SHORT OURO M5",
+      titleEn: "Stop Falling for Fake Breakouts on XAUUSD — PressureClock #Shorts",
+      titlePt: "Pare de Cair em Falso Rompimento no Ouro — PressureClock #Shorts",
+    },
     {
       id: "iUQ7wJikzOw",
       tagEn: "LIVE XAUUSD SHORT",
