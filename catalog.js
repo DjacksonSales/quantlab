@@ -394,7 +394,7 @@ window.QUANTLAB_DATA = {
   ],
   videos: [
     {
-      id: "YnUhFvBTCwo",
+      id: "55Yjw3xy-mM",
       tagEn: "NEW • FULL-BLEED SHORT",
       tagPt: "NOVO • SHORT OURO M5",
       titleEn: "Stop Getting Hunted by Sweeps on XAUUSD — LiquidityRadar #Shorts",
