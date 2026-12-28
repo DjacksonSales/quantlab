@@ -75,7 +75,9 @@ window.QUANTLAB_DATA = {
       logo: "./assets/products/waveeffort/logo.png",
       shots: [
         "./assets/products/waveeffort/s1.webp",
+        "./assets/products/waveeffort/impulse.gif",
         "./assets/products/waveeffort/s2.webp",
+        "./assets/products/waveeffort/combo.gif",
       ],
       mql5Url: "https://www.mql5.com/en/market/product/221668",
       blogUrl: "https://www.mql5.com/en/blogs/post/786744",
@@ -112,7 +114,9 @@ window.QUANTLAB_DATA = {
       logo: "./assets/products/regimecompass/logo.png",
       shots: [
         "./assets/products/regimecompass/s1.webp",
+        "./assets/products/regimecompass/regime.gif",
         "./assets/products/regimecompass/s2.webp",
+        "./assets/products/regimecompass/combo.gif",
       ],
       mql5Url: "https://www.mql5.com/en/market/product/221741",
       blogUrl: "https://www.mql5.com/en/blogs/post/786745",
@@ -226,7 +230,9 @@ window.QUANTLAB_DATA = {
       logo: "./assets/products/liquidityradar/logo.png",
       shots: [
         "./assets/products/liquidityradar/s1.webp",
+        "./assets/products/liquidityradar/sweeps.gif",
         "./assets/products/liquidityradar/s2.webp",
+        "./assets/products/liquidityradar/combo.gif",
       ],
       mql5Url: "https://www.mql5.com/en/market/product/221665",
       blogUrl: "https://www.mql5.com/en/blogs/post/786742",
@@ -263,7 +269,9 @@ window.QUANTLAB_DATA = {
       logo: "./assets/products/honestribbon/logo.png",
       shots: [
         "./assets/products/honestribbon/s1.webp",
+        "./assets/products/honestribbon/snapback.gif",
         "./assets/products/honestribbon/s2.webp",
+        "./assets/products/honestribbon/combo.gif",
       ],
       mql5Url: "https://www.mql5.com/en/market/product/221662",
       blogUrl: "https://www.mql5.com/en/blogs/post/786741",
@@ -385,6 +393,34 @@ window.QUANTLAB_DATA = {
     },
   ],
   videos: [
+    {
+      id: "YnUhFvBTCwo",
+      tagEn: "NEW • FULL-BLEED SHORT",
+      tagPt: "NOVO • SHORT OURO M5",
+      titleEn: "Stop Getting Hunted by Sweeps on XAUUSD — LiquidityRadar #Shorts",
+      titlePt: "Pare de Cair em Varredura de Stops — LiquidityRadar #Shorts",
+    },
+    {
+      id: "ZHv9RquJJpI",
+      tagEn: "NEW • FULL-BLEED SHORT",
+      tagPt: "NOVO • SHORT OURO M5",
+      titleEn: "Envelopes That Never Repaint on XAUUSD — HonestRibbon #Shorts",
+      titlePt: "Envelopes Que Nunca Repintam — HonestRibbon #Shorts",
+    },
+    {
+      id: "YfolkcX059g",
+      tagEn: "FREE INDICATOR • SHORT",
+      tagPt: "GRÁTIS • SHORT OURO M5",
+      titleEn: "Free MT5 Volume Wave Filter on Gold — WaveEffort #Shorts",
+      titlePt: "Filtro Gratuito de Volume no Ouro — WaveEffort #Shorts",
+    },
+    {
+      id: "KIKv2sACI3c",
+      tagEn: "FREE INDICATOR • SHORT",
+      tagPt: "GRÁTIS • SHORT OURO M5",
+      titleEn: "Know the Market Regime Before Trading — RegimeCompass #Shorts",
+      titlePt: "Saiba o Regime do Mercado Antes de Entrar — RegimeCompass #Shorts",
+    },
     {
       id: "yFu5kjqmu-E",
       tagEn: "NEW • FULL-BLEED SHORT",
