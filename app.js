@@ -16,7 +16,7 @@
         "Explore free and pro MetaTrader 5 indicators, bounded grid utilities, and upcoming C++20 DLL + Neural AI engines tested tick-by-tick across Gold, Forex, Indices, and B3.",
       heroBtnPrimary: "Explore MT5 Catalog",
       heroBtnFree: "Start with Free Tools",
-      trust1Title: "8 Published",
+      trust1Title: "9 Published",
       trust1Sub: "Live on MQL5 Market",
       trust2Title: "3 Free Tools",
       trust2Sub: "Zero-config entry",
@@ -29,14 +29,15 @@
       showcaseBtn: "View Details & Demo",
       catalogTitle: "QuantLab MT5 Catalog",
       catalogSub: "Download free standalone tools or test any Pro version in the MT5 Strategy Tester.",
-      filterAll: "All (8)",
+      filterAll: "All (9)",
       filterFree: "Free Tools (3)",
-      filterPro: "Pro ($30)",
+      filterPro: "Pro ($30+)",
       filterIndicator: "Indicators",
       filterUtility: "Utilities",
       btnDetails: "Details & Screens",
       btnGetFree: "Download Free",
       btnBuyDemo: "Test Demo / Buy",
+      btnRentDemo: "Rent ($30/mo) / Demo",
       btnGuide: "User Manual",
       pairsPrefix: "Pairs well with:",
       workflowsTitle: "Free → Pro Workflows",
@@ -56,6 +57,7 @@
         "Risk Disclosure: Trading Forex, Futures, Indices, and CFDs carries substantial risk and is not suitable for every investor. QuantLab tools are analytical and execution utilities and do not guarantee financial returns. Past backtest or live performance does not guarantee future results.",
       modalMql5Free: "Download Free on MQL5",
       modalMql5Pro: "Get Free Demo / Buy ($30)",
+      modalMql5Rent: "Rent ($30/mo) / Demo on MQL5",
       modalBlog: "Read Full Manual (MQL5 Blog)",
       modalVideo: "Watch Video on YouTube",
     },
@@ -71,7 +73,7 @@
         "Conheça indicadores gratuitos e Pro para MetaTrader 5, utilitários de grade com risco travado e os motores exclusivos em C++20 DLL + IA Neural validados em Ouro, Forex, Índices e B3.",
       heroBtnPrimary: "Ver Catálogo MT5",
       heroBtnFree: "Começar pelos Gratuitos",
-      trust1Title: "8 Publicados",
+      trust1Title: "9 Publicados",
       trust1Sub: "No ar no MQL5 Market",
       trust2Title: "3 Gratuitos",
       trust2Sub: "Prontos para usar",
@@ -84,14 +86,15 @@
       showcaseBtn: "Ver Detalhes e Demo",
       catalogTitle: "Catálogo QuantLab MT5",
       catalogSub: "Baixe as ferramentas gratuitas ou teste a Demo de qualquer versão Pro no Strategy Tester.",
-      filterAll: "Todos (8)",
+      filterAll: "Todos (9)",
       filterFree: "Gratuitos (3)",
-      filterPro: "Pro ($30)",
+      filterPro: "Pro ($30+)",
       filterIndicator: "Indicadores",
       filterUtility: "Utilitários",
       btnDetails: "Detalhes e Fotos",
       btnGetFree: "Baixar Grátis",
       btnBuyDemo: "Testar Demo / Comprar",
+      btnRentDemo: "Alugar ($30/mês) / Demo",
       btnGuide: "Manual",
       pairsPrefix: "Combina com:",
       workflowsTitle: "Combinações Grátis → Pro",
@@ -111,6 +114,7 @@
         "Aviso de Risco: Operações em Forex, Futuros, Índices e B3 envolvem alto risco financeiro. As ferramentas QuantLab são auxiliares de análise e execução e não garantem lucro futuro. Resultados passados em backtest ou conta real não garantem resultados futuros.",
       modalMql5Free: "Baixar Grátis no MQL5",
       modalMql5Pro: "Testar Demo / Comprar ($30)",
+      modalMql5Rent: "Alugar ($30/mês) / Demo no MQL5",
       modalBlog: "Ler Manual no MQL5 Blog",
       modalVideo: "Assistir no YouTube",
     },
@@ -151,7 +155,7 @@
         const tagline = lang === "pt" ? p.taglinePt : p.taglineEn;
         const summary = lang === "pt" ? p.summaryPt : p.summaryEn;
         const tierClass = p.tier === "free" ? "tier-free" : "tier-pro";
-        const ctaLabel = p.tier === "free" ? t("btnGetFree") : t("btnBuyDemo");
+        const ctaLabel = p.tier === "free" ? t("btnGetFree") : (p.isRentOnly ? t("btnRentDemo") : t("btnBuyDemo"));
         const ctaClass = p.tier === "free" ? "btn-primary" : "btn-gold";
         return `
           <article class="product-card" data-product-id="${p.id}">
@@ -277,7 +281,7 @@
 
     const mqlBtn = document.getElementById("modal-mql5-btn");
     mqlBtn.href = p.mql5Url;
-    mqlBtn.textContent = p.tier === "free" ? t("modalMql5Free") : t("modalMql5Pro");
+    mqlBtn.textContent = p.tier === "free" ? t("modalMql5Free") : (p.isRentOnly ? t("modalMql5Rent") : t("modalMql5Pro"));
     mqlBtn.className = `btn ${p.tier === "free" ? "btn-primary" : "btn-gold"}`;
 
     const blogBtn = document.getElementById("modal-blog-btn");

@@ -7,6 +7,46 @@ window.QUANTLAB_DATA = {
   },
   products: [
     {
+      id: "portfolio-dashboard-pro",
+      featured: true,
+      category: "utility",
+      tier: "pro",
+      priceUsd: 30,
+      isRentOnly: true,
+      badgeEn: "PRO UTILITY • $30/MO",
+      badgePt: "UTILITÁRIO PRO • $30/MÊS",
+      name: "QuantLab Portfolio Dashboard Pro",
+      taglineEn: "Prop Firm Guardian, News/Rollover Shield, Safe-Lot R-Engine, Asset Radar & AI Copilot",
+      taglinePt: "Guardião de Mesa Proprietária, Bloqueio de Notícias, Safe-Lot R, Radar e Copiloto IA",
+      summaryEn:
+        "Institutional MT5 cockpit uniting 1-click Prop Firm Guardian presets (FTMO, FundedNext, Apex, The5ers, B3), credit & withdrawal-safe HWM math, MT5 calendar News Blackout + pending order cancel, OrderCalcProfit Safe-Lot OCO, 24-symbol Asset Radar, live Web-Search AI Copilot, and Universal Indicator + Multi-EA control.",
+      summaryPt:
+        "Central institucional 100% MQL5 puro com presets de Mesa Proprietária (FTMO, FundedNext, Apex, The5ers, B3), cálculo blindado contra saque/bônus, Bloqueio Automático de Notícias com cancelamento de pendentes, Safe-Lot em R, Radar de 24 Ativos, Copiloto IA com busca na web e Controlador Universal de Indicadores.",
+      bulletsEn: [
+        "1-click Prop Firm presets + Static & 3-mode Trailing DD (Intraday, EOD, Lock+Buffer)",
+        "MT5 Calendar News Blackout (pauses Hub/EAs, cancels pendings, auto-resumes)",
+        "Safe-Lot R-Engine with Risk@SL %, restart-proof 50% partial & real commission math",
+        "24-Symbol Asset Radar + optional Gemini/OpenAI Copilot + Universal Indicator Control",
+      ],
+      bulletsPt: [
+        "Presets de Mesa Proprietária + DD Estático e 3 modos de Trailing DD (Intraday, EOD, Lock)",
+        "Bloqueio de Notícias pelo calendário MT5 (pausa robôs, cancela pendentes e retoma)",
+        "Motor Safe-Lot em Pontos ou R com Risk@SL %, parcial 50% à prova de reinício e taxas",
+        "Radar 24 Ativos + Copiloto IA (Gemini/OpenAI) com busca web + Controle de Indicadores",
+      ],
+      logo: "./assets/products/portfolio-dashboard-pro/logo.png",
+      shots: [
+        "./assets/products/portfolio-dashboard-pro/s1.webp",
+        "./assets/products/portfolio-dashboard-pro/pro_tour.gif",
+        "./assets/products/portfolio-dashboard-pro/s2.webp",
+        "./assets/products/portfolio-dashboard-pro/s3.webp",
+      ],
+      mql5Url: "https://www.mql5.com/en/market/product/222643",
+      blogUrl: "https://www.mql5.com/en/blogs/post/787286",
+      youtubeId: "9b6iSs_iyYY",
+      pairsWith: "Dynamic Grid Manager ($30/mo)",
+    },
+    {
       id: "waveclock",
       featured: true,
       category: "indicator",
@@ -344,16 +384,16 @@ window.QUANTLAB_DATA = {
       proUrl: "https://www.mql5.com/en/market/product/221662",
     },
     {
-      titleEn: "3. Control Center + Bounded Grid Execution",
-      titlePt: "3. Central de Controle + Grade com Risco Travado",
-      freeTool: "QuantLab Portfolio Dashboard (Free)",
-      proTool: "Dynamic Grid Manager ($30)",
+      titleEn: "3. Control Center + Pro Prop Shield + Grid Execution",
+      titlePt: "3. Central de Controle + Guardião Prop + Grade Travada",
+      freeTool: "Portfolio Dashboard (Free)",
+      proTool: "Dashboard Pro & Grid Manager ($30/mo)",
       descEn:
-        "Monitor account equity, daily risk limits, and Asset Radar on the free Dashboard, then launch Dynamic Grid Manager in 1 click to scale inside fixed SL/TP bounds.",
+        "Start on the free Portfolio Dashboard, upgrade to Dashboard Pro for automated Prop Firm Guardian, News Blackout, Safe-Lot R-Engine & AI Copilot, and pair with Dynamic Grid Manager in 1 click.",
       descPt:
-        "Acompanhe risco diário, capital e Radar de Ativos no Dashboard gratuito e dispare o Dynamic Grid Manager em 1 clique para escalar dentro do SL/TP fixo.",
+        "Comece no Portfolio Dashboard gratuito, evolua para o Dashboard Pro com Guardião de Mesa Proprietária, Bloqueio de Notícias, Safe-Lot R e Copiloto IA, e conecte ao Dynamic Grid Manager em 1 clique.",
       freeUrl: "https://www.mql5.com/en/market/product/220216",
-      proUrl: "https://www.mql5.com/en/market/product/218778",
+      proUrl: "https://www.mql5.com/en/market/product/222643",
     },
   ],
   directEditions: [
@@ -395,6 +435,20 @@ window.QUANTLAB_DATA = {
     },
   ],
   videos: [
+    {
+      id: "9b6iSs_iyYY",
+      tagEn: "NEW RELEASE • PRO UTILITY",
+      tagPt: "LANÇAMENTO • UTILITÁRIO PRO",
+      titleEn: "QuantLab Portfolio Dashboard Pro — Prop Firm Guardian, Asset Radar & AI Copilot",
+      titlePt: "QuantLab Portfolio Dashboard Pro — Guardião de Mesa, Radar e Copiloto IA",
+    },
+    {
+      id: "bkwIoy36wC8",
+      tagEn: "NEW • PROP FIRM SHORT",
+      tagPt: "NOVO • SHORT MESA PRO",
+      titleEn: "Protect Your Prop Firm Account Automatically in MT5 — Dashboard Pro #Shorts",
+      titlePt: "Proteja Sua Conta de Mesa Proprietária no Automático — Dashboard Pro #Shorts",
+    },
     {
       id: "ugZ_wpedWlY",
       tagEn: "NEW • REAL-TICKS +$816.20",
