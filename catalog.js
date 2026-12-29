@@ -7,6 +7,85 @@ window.QUANTLAB_DATA = {
   },
   products: [
     {
+      id: "renko-engine-pro",
+      featured: true,
+      category: "utility",
+      tier: "pro",
+      priceUsd: 59,
+      badgeEn: "PRO UTILITY • $59",
+      badgePt: "UTILITÁRIO PRO • $59",
+      name: "QuantLab Renko Engine Pro",
+      taglineEn: "8-Slot Multi-Asset Hub, 4 Renko Modes, 1-Click Visual Trade Bridge & Microstructure Strip",
+      taglinePt: "Hub de 8 Ativos, 4 Modos Renko, Boleta Visual no Gráfico e Barra de Microestrutura",
+      summaryEn:
+        "100% pure MQL5 (Zero DLL) institutional Renko workstation: builds fixed-lattice custom symbols from real broker ticks (CopyTicksRange), mixes Classic, Mean Renko, Asymmetric Reversal & Session-Locked ATR across up to 8 slots, syncs real ticks for Strategy Tester, and adds a solid 1-Click Visual Trade Bridge with draggable Entry/SL/TP lines.",
+      summaryPt:
+        "Estação Renko completa em MQL5 puro (Zero DLL): cria símbolos em grade fixa pelos ticks reais da corretora (CopyTicksRange), roda até 8 ativos juntos entre Clássico, Mean Renko, Reversão Assimétrica e ATR por Sessão, sincroniza Strategy Tester em tick real e traz Boleta Visual sólida com linhas arrastáveis no gráfico.",
+      bulletsEn: [
+        "8-Slot Multi-Asset / Multi-Box Hub + single-tab auto-attached Companion",
+        "4 Precision Engines: Classic, Mean Renko, Asymmetric (2..5) & Session-Locked ATR",
+        "1-Click Visual Trade Bridge + draggable Entry, SL & TP lines + Margin/Freeze guards",
+        "Live Microstructure Strip (Speed, LastDur, Effort, Buy/Sell %) + 15 languages + Free SDK",
+      ],
+      bulletsPt: [
+        "Hub de até 8 ativos/boxes juntos com abertura automática em aba única",
+        "4 Motores: Clássico, Mean Renko, Reversão Assimétrica (2..5) e ATR por Sessão",
+        "Boleta Visual com 1 clique + linhas arrastáveis de Entrada/SL/TP e trava de margem",
+        "Barra de Microestrutura (Velocidade, Esforço, % Compra/Venda) + 15 idiomas + SDK grátis",
+      ],
+      logo: "./assets/products/renko-engine-pro/logo.png",
+      shots: [
+        "./assets/products/renko-engine-pro/s1.webp",
+        "./assets/products/renko-engine-pro/bridge.gif",
+        "./assets/products/renko-engine-pro/s2.webp",
+        "./assets/products/renko-engine-pro/s3.webp",
+        "./assets/products/renko-engine-pro/s4.webp",
+      ],
+      mql5Url: "https://www.mql5.com/en/market/product/222848",
+      blogUrl: "https://www.mql5.com/en/blogs/post/787449",
+      youtubeId: "TZ_gv6-93z8",
+      pairsWith: "QuantLab Renko Engine (Free)",
+    },
+    {
+      id: "renko-engine",
+      featured: false,
+      category: "utility",
+      tier: "free",
+      priceUsd: 0,
+      badgeEn: "FREE • MQL5 MARKET",
+      badgePt: "GRÁTIS • MQL5 MARKET",
+      name: "QuantLab Renko Engine",
+      taglineEn: "Real-Tick Custom Symbol Renko Engine + Ghost Brick + Free EA SDK",
+      taglinePt: "Motor Renko por Tick Real Sem Repintura + Ghost Brick + SDK Grátis para Robôs",
+      summaryEn:
+        "Free 100% pure MQL5 Custom Symbol Renko generator built strictly from CopyTicksRange on a deterministic fixed-lattice grid (zero repaint across restarts), featuring bad-tick spike filtering, auto-reconnect backfill, 4-tick Strategy Tester sync, Ghost Brick target, 15 languages, and free EA SDK.",
+      summaryPt:
+        "Gerador Renko gratuito em MQL5 puro montado direto pelos ticks reais (CopyTicksRange) em grade fixa determinística sem repintura, com filtro de spikes, reconexão automática, Strategy Tester em tick real, Ghost Brick, 15 idiomas e SDK grátis.",
+      bulletsEn: [
+        "Fixed-lattice zero-repaint Renko built from real ticks across any MT5 asset",
+        "Auto Bid/Mid/Last detection + 1-tick bad-tick filter + auto-healing gaps",
+        "Real-tick Strategy Tester sync + single-tab Companion HUD + Ghost Brick target",
+        "Includes 3 presets (.set) and free QuantLabRenkoBridgeSDK.mqh for custom EAs",
+      ],
+      bulletsPt: [
+        "Grade fixa sem repintura montada direto por ticks reais em qualquer ativo MT5",
+        "Detecção automática Bid/Mid/Last + filtro de spikes e recuperação de falhas",
+        "Strategy Tester em tick real + Companion HUD em aba única + alvo Ghost Brick",
+        "Acompanha 3 presets (.set) e SDK gratuito (QuantLabRenkoBridgeSDK.mqh) para EAs",
+      ],
+      logo: "./assets/products/renko-engine/logo.png",
+      shots: [
+        "./assets/products/renko-engine/s1.webp",
+        "./assets/products/renko-engine/live.gif",
+        "./assets/products/renko-engine/s2.webp",
+        "./assets/products/renko-engine/s3.webp",
+      ],
+      mql5Url: "https://www.mql5.com/en/market/product/222847",
+      blogUrl: "https://www.mql5.com/en/blogs/post/787448",
+      youtubeId: "naI3Wr1QyDY",
+      pairsWith: "QuantLab Renko Engine Pro ($59)",
+    },
+    {
       id: "portfolio-dashboard-pro",
       featured: true,
       category: "utility",
@@ -395,6 +474,18 @@ window.QUANTLAB_DATA = {
       freeUrl: "https://www.mql5.com/en/market/product/220216",
       proUrl: "https://www.mql5.com/en/market/product/222643",
     },
+    {
+      titleEn: "4. Non-Repainting Renko + Visual Chart Trading",
+      titlePt: "4. Renko Sem Repintura + Boleta Visual no Gráfico",
+      freeTool: "QuantLab Renko Engine (Free)",
+      proTool: "QuantLab Renko Engine Pro ($59)",
+      descEn:
+        "Start with the free single-slot real-tick Renko Engine & EA SDK, then step up to Renko Engine Pro for an 8-slot Multi-Asset Hub, Mean/Asymmetric/ATR modes, Microstructure telemetry, and 1-Click Visual Trade Bridge directly inside Renko charts.",
+      descPt:
+        "Comece pelo Renko Engine gratuito em grade fixa com SDK grátis para EAs e evolua para o Renko Engine Pro para rodar até 8 ativos no Hub, modos Mean/Assimétrico/ATR, barra de microestrutura e Boleta Visual em 1 clique direto no gráfico Renko.",
+      freeUrl: "https://www.mql5.com/en/market/product/222847",
+      proUrl: "https://www.mql5.com/en/market/product/222848",
+    },
   ],
   directEditions: [
     {
@@ -435,6 +526,34 @@ window.QUANTLAB_DATA = {
     },
   ],
   videos: [
+    {
+      id: "TZ_gv6-93z8",
+      tagEn: "NEW RELEASE • PRO UTILITY",
+      tagPt: "LANÇAMENTO • UTILITÁRIO PRO",
+      titleEn: "QuantLab Renko Engine Pro — Multi-Asset Hub, Visual Trade Bridge & 4 Renko Modes",
+      titlePt: "QuantLab Renko Engine Pro — Hub Multiativo, Boleta Visual e 4 Modos Renko",
+    },
+    {
+      id: "naI3Wr1QyDY",
+      tagEn: "NEW FREE UTILITY",
+      tagPt: "NOVO GRÁTIS • MQL5",
+      titleEn: "QuantLab Renko Engine (FREE) — Real-Tick Custom Symbol Renko for MT5",
+      titlePt: "QuantLab Renko Engine (GRÁTIS) — Renko por Tick Real Sem Repintura",
+    },
+    {
+      id: "pIaWmCoZHy8",
+      tagEn: "NEW • RENKO PRO SHORT",
+      tagPt: "NOVO • SHORT RENKO PRO",
+      titleEn: "Trade Directly Inside Custom MT5 Renko Charts in 1 Click #Shorts",
+      titlePt: "Opere Direto no Gráfico Renko com 1 Clique e Linhas Arrastáveis #Shorts",
+    },
+    {
+      id: "faJmySrmZ60",
+      tagEn: "NEW • FREE RENKO SHORT",
+      tagPt: "NOVO • SHORT RENKO GRÁTIS",
+      titleEn: "Why MT5 Renko Repaints (And How Real Ticks Fix It) #Shorts",
+      titlePt: "Por Que Renko Comum Repinta no MT5 e Como Ticks Reais Resolvem #Shorts",
+    },
     {
       id: "9b6iSs_iyYY",
       tagEn: "NEW RELEASE • PRO UTILITY",

@@ -16,9 +16,9 @@
         "Explore free and pro MetaTrader 5 indicators, bounded grid utilities, and upcoming C++20 DLL + Neural AI engines tested tick-by-tick across Gold, Forex, Indices, and B3.",
       heroBtnPrimary: "Explore MT5 Catalog",
       heroBtnFree: "Start with Free Tools",
-      trust1Title: "9 Published",
+      trust1Title: "11 Published",
       trust1Sub: "Live on MQL5 Market",
-      trust2Title: "3 Free Tools",
+      trust2Title: "4 Free Tools",
       trust2Sub: "Zero-config entry",
       trust3Title: "Zero Repaint",
       trust3Sub: "Causal bar-close math",
@@ -29,8 +29,8 @@
       showcaseBtn: "View Details & Demo",
       catalogTitle: "QuantLab MT5 Catalog",
       catalogSub: "Download free standalone tools or test any Pro version in the MT5 Strategy Tester.",
-      filterAll: "All (9)",
-      filterFree: "Free Tools (3)",
+      filterAll: "All (11)",
+      filterFree: "Free Tools (4)",
       filterPro: "Pro ($30+)",
       filterIndicator: "Indicators",
       filterUtility: "Utilities",
@@ -73,9 +73,9 @@
         "Conheça indicadores gratuitos e Pro para MetaTrader 5, utilitários de grade com risco travado e os motores exclusivos em C++20 DLL + IA Neural validados em Ouro, Forex, Índices e B3.",
       heroBtnPrimary: "Ver Catálogo MT5",
       heroBtnFree: "Começar pelos Gratuitos",
-      trust1Title: "9 Publicados",
+      trust1Title: "11 Publicados",
       trust1Sub: "No ar no MQL5 Market",
-      trust2Title: "3 Gratuitos",
+      trust2Title: "4 Gratuitos",
       trust2Sub: "Prontos para usar",
       trust3Title: "Zero Repintura",
       trust3Sub: "Sinal trava na barra fechada",
@@ -86,8 +86,8 @@
       showcaseBtn: "Ver Detalhes e Demo",
       catalogTitle: "Catálogo QuantLab MT5",
       catalogSub: "Baixe as ferramentas gratuitas ou teste a Demo de qualquer versão Pro no Strategy Tester.",
-      filterAll: "Todos (9)",
-      filterFree: "Gratuitos (3)",
+      filterAll: "Todos (11)",
+      filterFree: "Gratuitos (4)",
       filterPro: "Pro ($30+)",
       filterIndicator: "Indicadores",
       filterUtility: "Utilitários",
@@ -281,7 +281,16 @@
 
     const mqlBtn = document.getElementById("modal-mql5-btn");
     mqlBtn.href = p.mql5Url;
-    mqlBtn.textContent = p.tier === "free" ? t("modalMql5Free") : (p.isRentOnly ? t("modalMql5Rent") : t("modalMql5Pro"));
+    if (p.tier === "free") {
+      mqlBtn.textContent = t("modalMql5Free");
+    } else if (p.isRentOnly) {
+      mqlBtn.textContent = t("modalMql5Rent");
+    } else {
+      mqlBtn.textContent =
+        lang === "pt"
+          ? `Testar Demo / Comprar ($${p.priceUsd || 30})`
+          : `Get Free Demo / Buy ($${p.priceUsd || 30})`;
+    }
     mqlBtn.className = `btn ${p.tier === "free" ? "btn-primary" : "btn-gold"}`;
 
     const blogBtn = document.getElementById("modal-blog-btn");
